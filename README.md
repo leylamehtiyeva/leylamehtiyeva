@@ -39,7 +39,7 @@ A retrieval-augmented generation project integrating Elasticsearch, OpenAI model
 
 **LLM & Retrieval:** OpenAI API, Elasticsearch, FAISS, RAG, Tool Calling
 
-**Machine Learning:** CatBoost, scikit-learn, Recommendation Systems, Learning to Rank
+**Machine Learning:** Recommendation Systems, Learning to Rank, Gradient Boosting (CatBoost, LightGBM), Siamese Networks
 
 **Engineering:** Docker, Azure ML, Pydantic, Evaluation & Observability
 
