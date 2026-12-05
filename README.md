@@ -1,6 +1,6 @@
 # Leyla Mehtiyeva
 
-**ML/AI Engineer | RecSyS, LLM Systems, Agents, Retrieval & Ranking**
+**ML/AI Engineer | RecSys, LLM Systems, Agents, Retrieval & Ranking**
 
 I'm an ML/AI Engineer with a background in machine learning, recommendation systems, and LLM-based applications.
 
@@ -8,9 +8,12 @@ My work focuses on building practical AI systems, with particular attention to a
 
 ## Featured Projects
 
-### [Booking AI System](https://github.com/leylamehtiyeva/booking-ai-system)
+### [Booking AI System](https://github.com/leylamehtiyeva/booking-ai-showcase)
 
 A conversational AI system for accommodation search, built around explicit conversation state, structured contracts, and deterministic decision-making.
+
+**Project website:** https://booking-ai-system.pages.dev/  
+**Technical documentation:** [GitHub Showcase](https://github.com/leylamehtiyeva/booking-ai-showcase)
 
 - Multi-turn conversations with state management
 - Retrieval, constraint matching, and ranking
